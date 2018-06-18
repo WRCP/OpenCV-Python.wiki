@@ -29,5 +29,13 @@ http://robotclass.ru/tutorials/opencv-video-rgb-hsv-gray/
 ### Разное
 https://www.codingforentrepreneurs.com/search/?q=opencv
 
+### Виртуальое окружение
+
+https://lancelote.gitbooks.io/intermediate-python/content/book/virtual_environment.html
+
+https://www.coursera.org/learn/diving-in-python/lecture/posQy/virtual-noie-okruzhieniie-virtualenv-ustanovka-i-zapusk-jupyter-notebook
+
+http://warmwave.ru/kompy-i-seti/ustanovka-python-virtualenv-na-mac.html
+
 
 ***
