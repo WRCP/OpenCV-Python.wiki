@@ -5,6 +5,10 @@ https://brew.sh
 
 https://python-scripts.com/install-python
 
+Установка OpenCV на Raspberry
+
+http://robotclass.ru/articles/raspberrypi-3-opencv-3-install/
+
 ### Пути
 
 ln -s /usr/local/Cellar/opencv/3.4.1_5/lib/python3.6/site-packages/cv2.cpython-36m-darwin.so
@@ -24,5 +28,6 @@ http://robotclass.ru/tutorials/opencv-video-rgb-hsv-gray/
 
 ### Разное
 https://www.codingforentrepreneurs.com/search/?q=opencv
+
 
 ***
